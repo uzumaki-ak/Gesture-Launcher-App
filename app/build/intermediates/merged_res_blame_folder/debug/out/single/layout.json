@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.gesturelauncher.app-mergeDebugResources-31:/layout/activity_record_gesture.xml",
+        "source": "com.gesturelauncher.app-main-34:/layout/activity_record_gesture.xml"
+    },
+    {
+        "merged": "C:\\Users\\asnoi\\.gradle\\daemon\\8.4\\com.gesturelauncher.app-mergeDebugResources-31:\\layout\\item_app.xml",
+        "source": "C:\\Users\\asnoi\\.gradle\\daemon\\8.4\\com.gesturelauncher.app-main-34:\\layout\\item_app.xml"
+    },
+    {
+        "merged": "C:\\Users\\asnoi\\.gradle\\daemon\\8.4\\com.gesturelauncher.app-mergeDebugResources-31:\\layout\\activity_settings.xml",
+        "source": "C:\\Users\\asnoi\\.gradle\\daemon\\8.4\\com.gesturelauncher.app-main-34:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\asnoi\\.gradle\\daemon\\8.4\\com.gesturelauncher.app-mergeDebugResources-31:\\layout\\activity_app_picker.xml",
+        "source": "C:\\Users\\asnoi\\.gradle\\daemon\\8.4\\com.gesturelauncher.app-main-34:\\layout\\activity_app_picker.xml"
+    },
+    {
+        "merged": "C:\\Users\\asnoi\\.gradle\\daemon\\8.4\\com.gesturelauncher.app-mergeDebugResources-31:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\asnoi\\.gradle\\daemon\\8.4\\com.gesturelauncher.app-main-34:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\asnoi\\.gradle\\daemon\\8.4\\com.gesturelauncher.app-mergeDebugResources-31:\\layout\\activity_record_gesture.xml",
+        "source": "C:\\Users\\asnoi\\.gradle\\daemon\\8.4\\com.gesturelauncher.app-main-34:\\layout\\activity_record_gesture.xml"
+    },
+    {
+        "merged": "C:\\Users\\asnoi\\.gradle\\daemon\\8.4\\com.gesturelauncher.app-mergeDebugResources-31:\\layout\\item_gesture.xml",
+        "source": "C:\\Users\\asnoi\\.gradle\\daemon\\8.4\\com.gesturelauncher.app-main-34:\\layout\\item_gesture.xml"
+    }
+]

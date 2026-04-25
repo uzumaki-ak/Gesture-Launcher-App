@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_gray">#888888</color>
+    <color name="background_matte">#050505</color>
+    <color name="bg_dark">#050505</color>
+    <color name="black">#FF000000</color>
+    <color name="on_primary">#050505</color>
+    <color name="on_surface">#F2F2F2</color>
+    <color name="primary">#F2F2F2</color>
+    <color name="primary_variant">#888888</color>
+    <color name="status_green">#00FF88</color>
+    <color name="status_red">#FF4444</color>
+    <color name="stroke_industrial">#1A1A1A</color>
+    <color name="surface">#050505</color>
+    <color name="text_bone">#F2F2F2</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Gesture Launcher</string>
+    <style name="Theme.GestureLauncher" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="android:windowBackground">@color/background_matte</item>
+        <item name="android:statusBarColor">@color/background_matte</item>
+        <item name="android:navigationBarColor">@color/background_matte</item>
+    </style>
+</resources>

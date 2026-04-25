@@ -1,0 +1,5 @@
+-keep class com.gesturelauncher.** { *; }
+-keepclassmembers class com.gesturelauncher.** { *; }
+-keep class com.google.gson.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
